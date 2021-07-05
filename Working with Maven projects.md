@@ -8,7 +8,7 @@ As part of vRealize Automation Content Generator, we provide a Maven archetype d
 mvn archetype:generate \
   -DarchetypeGroupId=com.vmware.devops \
   -DarchetypeArtifactId=vrealize-automation-content-generator-project \
-  -DarchetypeVersion=1.0-SNAPSHOT \
+  -DarchetypeVersion=1.0 \
   -DgroupId=<your.group.id> \
   -DartifactId=<myProject> \
   -Dinstance=https://<vra-instance> \

@@ -9,8 +9,6 @@
 - Generation - the act of creating content in the target system
 - Reverse generation - the act of creating code representation of existing content in the target system
 
-> As the ready-to-use deliverables are not yet published to the respective repositories, you'll need to compile the code locally before following the steps bellow. See the development section of the wiki for more information.
-
 ## Starting a new project
 
 It's recommended that you use a Maven project for content development as we've build our tooling around it, but any other project format should work as well if you're confident you can set that up.
